@@ -1,0 +1,5 @@
+{
+  "name": "WorkFlow Master",
+  "description": "A comprehensive work routine management application that allows users to schedule activities in 30-minute slots across the week, track time distribution via interactive charts, and manage custom activity categories.",
+  "requestFramePermissions": []
+}
